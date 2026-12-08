@@ -1,0 +1,51 @@
+store_id,store_name,store_format,region,city,mall_location,store_floor_area_sqm,opening_date,active_pos_terminals_count,store_manager_id,is_open
+STR-0000000001,FLUX Summit Properties Inc.,CENTRAL_WAREHOUSE,Region XIII,James Ville,,1937,2022-06-29,0,MGR-0000000046,1
+STR-0000000002,Bond Ventures Corporation,FLAGSHIP_STORE,Region XII,Patrick Ville,First Summit Enterprise Inc.,1234,2023-04-22,11,MGR-0000000035,1
+STR-0000000003,Sovereign Construction Corporation,FLAGSHIP_STORE,Region IV-A,Jennifer Ville,QK King Bank Inc.,1060,2019-03-01,2,MGR-0000000037,1
+STR-0000000004,MAU Hotel Inc.,MALL_BRANCH,Region IX,Todd Ville,Triple Construction Inc.,512,2018-06-27,5,MGR-0000000015,1
+STR-0000000005,Allen Millennium Bank Corporation,CENTRAL_WAREHOUSE,Region X,Nicholas Ville,,1467,2020-11-13,0,MGR-0000000047,1
+STR-0000000006,Davis Silver Company Corporation,EXPRESS_KIOSK,Region II,Jennifer Ville,Ware Capital Inc.,85,2017-09-15,7,MGR-0000000043,1
+STR-0000000007,GGQ Equities Corporation,CENTRAL_WAREHOUSE,Region III,Dylan Ville,,1761,2026-06-25,0,MGR-0000000028,1
+STR-0000000008,Sovereign Technologies Limited,CENTRAL_WAREHOUSE,Region IV-A,Heather Ville,,1486,2017-11-21,0,MGR-0000000008,1
+STR-0000000009,Jones Services Corporation,EXPRESS_KIOSK,Region IX,Charles Ville,Conner Morning Union Company Corporation,106,2025-11-27,4,MGR-0000000036,1
+STR-0000000010,Henry Millennium Trust Inc.,FLAGSHIP_STORE,Region I,Casey Ville,Far Company Corporation,927,2017-08-08,5,MGR-0000000036,1
+STR-0000000011,CVL Star Properties Inc.,EXPRESS_KIOSK,Region IX,Brandon Ville,Allied Equities Corporation,53,2025-03-31,9,MGR-0000000021,1
+STR-0000000012,UZY Morning Hotel Corporation,FLAGSHIP_STORE,CAR,John Ville,ADQ Silver Sun Construction Corporation,1250,2022-03-06,5,MGR-0000000049,1
+STR-0000000013,Buchanan Crown Empire Holdings Corporation,MALL_BRANCH,Region III,Courtney Ville,FI Services Corporation,294,2023-07-11,2,MGR-0000000015,1
+STR-0000000014,Philippine Morning Gold Company Inc.,FLAGSHIP_STORE,Region X,Charles Ville,Pacific Equities Inc.,1081,2024-07-23,2,MGR-0000000004,1
+STR-0000000015,Morgan Services Inc.,EXPRESS_KIOSK,Region VI,Susan Ville,Robinson Star Trust Inc.,93,2022-10-08,8,MGR-0000000040,1
+STR-0000000016,DA Sun World Capital Inc.,EXPRESS_KIOSK,Region II,Jennifer Ville,WM Liberty Crown Properties Corporation,72,2023-08-07,12,MGR-0000000048,1
+STR-0000000017,Filipino Genesis Solutions Inc.,EXPRESS_KIOSK,Region VII,Dakota Ville,Rising World Manufacturing Corporation,61,2020-04-02,11,MGR-0000000037,1
+STR-0000000018,Philippine Gold Ventures Corporation,CENTRAL_WAREHOUSE,Region VIII,Danielle Ville,,1432,2023-10-22,0,MGR-0000000046,1
+STR-0000000019,OTVQ Equities Inc.,MALL_BRANCH,Region XII,James Ville,Advanced Morning Trust Corporation,266,2023-04-12,12,MGR-0000000019,1
+STR-0000000020,Pacific Technologies Corporation,MALL_BRANCH,Region VII,Theresa Ville,RUWX Properties Corporation,252,2024-07-16,8,MGR-0000000031,1
+STR-0000000021,Oriental Union Trust Corporation,FLAGSHIP_STORE,Region III,Mason Ville,WIUD Century Crown Finance Inc.,1197,2024-01-05,9,MGR-0000000046,0
+STR-0000000022,Holland Company Inc.,FLAGSHIP_STORE,Region IX,Tyler Ville,Clarke Resorts Corporation,898,2025-05-12,10,MGR-0000000023,1
+STR-0000000023,ODWM Technologies Corporation,EXPRESS_KIOSK,Region XII,Kelly Ville,Cantu Capital Corporation,111,2018-06-27,7,MGR-0000000025,1
+STR-0000000024,Quad Empire Gold Holdings Inc.,MALL_BRANCH,Region IV-A,Robert Ville,Prime Trust Inc.,324,2018-09-08,11,MGR-0000000020,1
+STR-0000000025,Morris Sun Genesis Technologies Corporation,EXPRESS_KIOSK,Region IV-B,Juan Ville,Owens Enterprise Corporation,74,2018-09-24,2,MGR-0000000044,1
+STR-0000000026,Thompson Morning Sun Enterprise Inc.,CENTRAL_WAREHOUSE,Region IX,Maureen Ville,,1688,2024-03-05,0,MGR-0000000005,1
+STR-0000000027,Triple Silver Services Inc.,MALL_BRANCH,Region IV-B,David Ville,Allied Summit Union Bank Limited,157,2022-01-27,4,MGR-0000000031,1
+STR-0000000028,Wilson Resources Corporation,MALL_BRANCH,Region XI,Julia Ville,GYCR Summit Silver Resorts Corporation,457,2017-10-08,10,MGR-0000000046,1
+STR-0000000029,Adams State Properties Corporation,EXPRESS_KIOSK,NCR,Kimberly Ville,XB King Finance Limited,52,2026-07-06,8,MGR-0000000003,0
+STR-0000000030,Walker Trust Corporation,FLAGSHIP_STORE,Region VII,Justin Ville,Cyber Company Corporation,1246,2021-09-06,10,MGR-0000000009,1
+STR-0000000031,XT Enterprise Inc.,EXPRESS_KIOSK,Region IV-B,April Ville,National Electricity Corporation of the Philippines,90,2023-05-11,4,MGR-0000000001,1
+STR-0000000032,Rojas Gold Equities Corporation,MALL_BRANCH,Region III,Nathaniel Ville,Great Century Enterprise Corporation,562,2025-01-22,3,MGR-0000000003,1
+STR-0000000033,Dyer Summit Gold Trust Inc.,CENTRAL_WAREHOUSE,Region IV-A,Mark Ville,,1454,2024-03-17,0,MGR-0000000048,1
+STR-0000000034,WGKD Empire Sun Ventures Inc.,FLAGSHIP_STORE,Region VI,Jennifer Ville,Johnson Properties Inc.,1155,2026-10-05,3,MGR-0000000047,1
+STR-0000000035,Williamson Services Inc.,FLAGSHIP_STORE,Region III,Peter Ville,WB Capital Corporation,1183,2025-07-16,7,MGR-0000000045,1
+STR-0000000036,Manila Resources Corporation,EXPRESS_KIOSK,Region XI,Jose Ville,Filipino Foods Inc.,90,2026-09-02,8,MGR-0000000014,1
+STR-0000000037,YC Century Services Inc.,FLAGSHIP_STORE,Region III,Tammy Ville,Grand Millennium Liberty Mining Inc.,1290,2023-08-25,2,MGR-0000000027,1
+STR-0000000038,Allied Sun Morning Construction Corporation,FLAGSHIP_STORE,CAR,Ariel Ville,Quad State Resources Corporation,1189,2017-07-23,2,MGR-0000000043,1
+STR-0000000039,Rising World Sun Technologies Inc.,MALL_BRANCH,Region X,Eric Ville,NHHQ City Union Banking Corporation,265,2019-04-04,9,MGR-0000000011,1
+STR-0000000040,Griffin Morning Gold Properties Corporation,CENTRAL_WAREHOUSE,CAR,Shannon Ville,,1442,2018-10-22,0,MGR-0000000027,1
+STR-0000000041,Adams World Properties Inc.,CENTRAL_WAREHOUSE,Region VI,Eric Ville,,1977,2026-09-06,0,MGR-0000000025,1
+STR-0000000042,FSK King Banking Corporation,EXPRESS_KIOSK,Region VIII,Julie Ville,XD Liberty Silver Finance Corporation,93,2020-07-02,7,MGR-0000000042,1
+STR-0000000043,MA Gold Morning Enterprise Corporation,FLAGSHIP_STORE,CAR,Elizabeth Ville,Advanced Millennium City Capital Limited,1287,2022-08-16,9,MGR-0000000044,1
+STR-0000000044,CIP World Sun Company Corporation,EXPRESS_KIOSK,NCR,Cheryl Ville,Far Summit Genesis Holdings Inc.,91,2017-12-06,2,MGR-0000000004,0
+STR-0000000045,KVO Ventures Inc.,FLAGSHIP_STORE,Region XI,Christine Ville,PDJW Resorts Inc.,891,2018-06-22,5,MGR-0000000015,1
+STR-0000000046,Mcdaniel Summit Resources Corporation,CENTRAL_WAREHOUSE,CAR,Ryan Ville,,1612,2018-11-23,0,MGR-0000000027,1
+STR-0000000047,Far Millennium Dragon Banking Inc.,EXPRESS_KIOSK,Region III,Joshua Ville,Johnson Morning Banking Corporation,87,2026-06-29,2,MGR-0000000047,1
+STR-0000000048,Bass Dragon Star Resorts Corporation,FLAGSHIP_STORE,Region XIII,Taylor Ville,Montgomery Genesis Enterprise Corporation,1076,2022-01-17,2,MGR-0000000007,1
+STR-0000000049,NN Empire Capital Corporation,CENTRAL_WAREHOUSE,Region XII,Richard Ville,,1291,2023-07-30,0,MGR-0000000033,0
+STR-0000000050,Marshall Empire Genesis Mining Inc.,MALL_BRANCH,Region III,Cole Ville,Far Resorts Corporation,345,2021-12-17,11,MGR-0000000008,1
