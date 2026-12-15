@@ -24,11 +24,12 @@ def get_spark_session(app_name: str = "OmniFlowLakehouse") -> SparkSession:
     )
     return configure_spark_with_delta_pip(builder).getOrCreate()
 
-def add_audit_columns(df: DataFrame, batch_id: str) -> DataFrame:
+def add_audit_columns(df: DataFrame, batch_id: str, source_name: str | None = None) -> DataFrame:
     """Attach standard Bronze audit metadata columns."""
+    source_col = F.lit(source_name) if source_name else F.col("_metadata.file_path")
     return (
         df.withColumn("_ingested_at", F.current_timestamp())
-          .withColumn("_source_file_name", F.input_file_name())
+          .withColumn("_source_file_name", source_col)
           .withColumn("_batch_id", F.lit(batch_id))
     )
 
