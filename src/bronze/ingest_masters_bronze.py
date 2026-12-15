@@ -17,7 +17,7 @@ def ingest_masters_bronze(spark: SparkSession, db_path: str, bronze_base_path: s
                 for c in cols
                 ])
             df = spark.createDataFrame(rows, schema=schema)
-            df_audited = add_audit_columns(df, str(uuid.uuid4()))
+            df_audited = add_audit_columns(df, str(uuid.uuid4()), source_name=f"sqlite:{table}")
             df_audited.write.format("delta").mode("append").save(f"{bronze_base_path}/{table}")
             print(f"Ingested {table} -> {bronze_base_path}/{table}")
     
